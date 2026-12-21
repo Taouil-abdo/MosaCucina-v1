@@ -1,0 +1,15 @@
+/* The frame of the pages that start with plain content (Support, legal pages,
+   Mon espace, 404, 502): room for the fixed top bar, the page, the footer. */
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-top: var(--site-bar-h);
+  background: #f0f0f7;
+}
+
+.content {
+  flex: 1 0 auto;
+  width: 100%;
+}

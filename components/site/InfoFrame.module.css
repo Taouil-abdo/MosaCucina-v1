@@ -1,0 +1,21 @@
+/* The frame Framer puts around the help and legal pages: centred, at most
+   1200px wide, with padding on tablet and phone (measured from Framer). */
+.frame {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px 56px;
+  overflow: hidden;
+}
+
+@media (min-width: 810px) {
+  .frame {
+    padding: 56px 24px 64px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .frame {
+    padding: 0;
+  }
+}

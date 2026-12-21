@@ -1,0 +1,24 @@
+:root {
+  /* Height of the site's fixed top bar (components/site/SiteHeader). */
+  --site-bar-h: clamp(60px, 5.6vw, 84px);
+  --site-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* What Framer sets on every page; the Mosa components expect it. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background: #f0f0f7;
+  color: #111219;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
